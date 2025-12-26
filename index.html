@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人網站</title>
+    <style>
+        /* --- 基礎設定 --- */
+        :root {
+            --primary-color: #2563eb; /* 主色調：寶藍色 */
+            --bg-color: #f8fafc;      /* 背景色：淺灰 */
+            --text-color: #1e293b;    /* 文字色：深灰 */
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        /* --- 導覽列 --- */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+        }
+        .logo { font-weight: bold; font-size: 1.2rem; }
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+        .nav-links a:hover { color: var(--primary-color); }
+
+        /* --- 區塊通用樣式 --- */
+        section {
+            padding: 60px 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h2 { border-bottom: 2px solid var(--primary-color); display: inline-block; padding-bottom: 5px; }
+
+        /* --- 個人簡介 (Hero Section) --- */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: #64748b; }
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        /* --- 作品集網格 --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-5px); }
+
+        /* --- 頁尾 --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #e2e8f0;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">User's Portfolio</div>
+        <div class="nav-links">
+            <a href="#about">關於我</a>
+            <a href="#projects">精選作品</a>
+            <a href="#contact">聯絡方式</a>
+        </div>
+    </nav>
+
+    <section id="about" class="hero">
+        <h1>你好，我是 [你的名字] 👋</h1>
+        <p>一名熱愛技術與設計的開發者 / 創作者</p>
+        <p>專注於解決問題，創造有價值的數位體驗。</p>
+        <a href="#contact" class="btn">聯絡我</a>
+    </section>
+
+    <section>
+        <h2>我的技能</h2>
+        <ul>
+            <li><strong>專業領域：</strong> 網頁開發、數據分析、專案管理</li>
+            <li><strong>工具：</strong> Python, JavaScript, Figma, Excel</li>
+            <li><strong>軟實力：</strong> 團隊溝通、邏輯思考</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>精選作品</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>作品名稱 A</h3>
+                <p>這是一個使用 Python 建立的數據分析專案，解決了自動化報表的問題。</p>
+            </div>
+            <div class="card">
+                <h3>作品名稱 B</h3>
+                <p>個人部落格網站，使用現代化 CSS 技術，並串接了第三方 API。</p>
+            </div>
+            <div class="card">
+                <h3>作品名稱 C</h3>
+                <p>參與的大學/公司專案，負責前端介面設計與使用者體驗優化。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>聯絡方式</h2>
+        <p>歡迎透過以下方式與我聯繫，討論合作機會：</p>
+        <p>📧 Email: example@email.com</p>
+        <p>🔗 LinkedIn: [你的連結]</p>
+        <p>🐙 GitHub: [你的連結]</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 [你的名字]. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
